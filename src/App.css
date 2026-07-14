@@ -1,0 +1,5 @@
+/* App content layout styles */
+.app-content-wrapper {
+  min-height: calc(100vh - 72px);
+  background-color: #f8fafc;
+}
